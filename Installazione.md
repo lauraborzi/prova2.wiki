@@ -1,7 +1,7 @@
 # Questa è la pagina di installazione
 
 ## Ecco come iniziare
-
+[[Home]]
 Secondo metodo clicca qui [Vai qui](https://github.com/lauraborzi/prova2/wiki/Installazione#secondo-metodo)
 
 ***
