@@ -1,4 +1,4 @@
 * Home
 * [[Installazione]]
-  * [[Installazione#ecco-come-iniziare]]
+  * [Come iniziare][[Installazione#ecco-come-iniziare]]
   * [Secondo metodo](https://github.com/lauraborzi/prova2/wiki/Installazione#secondo-metodo)
