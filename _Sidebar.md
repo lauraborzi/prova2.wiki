@@ -1,4 +1,4 @@
 * Home
 * Installazione
- * Primo metodo
+  * Primo metodo
   * Secondo metodo
