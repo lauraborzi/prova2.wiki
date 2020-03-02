@@ -1,1 +1,1 @@
-[Repository Progetto](https://github.com/lauraborzi/prova2/wiki)
+[Repository Progetto](https://github.com/lauraborzi/prova2)
